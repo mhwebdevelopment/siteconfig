@@ -72,7 +72,7 @@ export default defineSite({
           heading: "Your whole website is one config file. That simple...",
           subheading: "Edit a TypeScript file, push to GitHub, done. No build step, no server, no CMS. The site renders itself in the browser and refreshes when your config changes.",
           cta: {
-            label: "Get started free",
+            label: "Get started",
             href: "/#get-started"
           },
           secondaryCta: {
